@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="NEXTRON – Audio technology, electronics repair and custom design">NEXTRON – Audiotechnika, elektronikai szerviz és egyedi tervezés</title>
+  <meta name="description" content="Audiotechnikai eszközök vizsgálata és javítása, elektronikai szerviz és egyedi áramkörök tervezése. NEXTRON – Technology. Precision. Innovation.">
+  <meta name="theme-color" content="#247BBE">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NEXTRON – Technology. Precision. Innovation.">
+  <meta property="og:description" content="Audiotechnika, elektronikai szerviz és egyedi elektronikai tervezés.">
+  <!-- Ha megvan a domain, vedd ki a megjegyzésből és írd át:
+  <link rel="canonical" href="https://SAJAT-DOMAIN/"> -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<!--
+  FORDÍTÁS: a magyar szöveg az elemen belül van, az angol a data-en
+  attribútumban. Ha az egyiket átírod, írd át a másikat is.
+  Data-en attribútumú elembe csak szöveg kerüljön, másik HTML-elem ne.
+-->
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content">Ugrás a tartalomra</a>
+
+  <!-- ===== FEJLÉC ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="NEXTRON">NEXTRON</a>
+
+      <nav class="main-nav" aria-label="Fő navigáció" data-en-aria-label="Main navigation">
+        <a href="#home" data-en="Home">Főoldal</a>
+        <a href="#services" data-en="Services">Szolgáltatások</a>
+        <a href="#story" data-en="Our story">Történetünk</a>
+        <a href="#contact" data-en="Contact">Kapcsolatfelvétel</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Nyelvválasztás" data-en-aria-label="Language selection">
+          <button type="button" data-lang="hu" aria-pressed="true" aria-label="Magyar">HU</button>
+          <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+
+        <div class="menu" id="menu">
+          <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="menu-panel">
+            <span class="menu-icon" aria-hidden="true"></span>
+            <span class="menu-label" data-en="Menu">Menü</span>
+          </button>
+          <nav class="menu-panel" id="menu-panel" aria-label="Gyors navigáció" data-en-aria-label="Quick navigation" hidden>
+            <a href="#home" data-en="Home">Főoldal</a>
+            <a href="#services" data-en="Services">Szolgáltatások</a>
+            <a href="#story" data-en="Our story">Történetünk</a>
+            <a href="#contact" data-en="Contact">Kapcsolatfelvétel</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 data-en="Behind the technology stands expertise.">A technológia mögött szakértelem áll.</h1>
+          <p class="hero-lead" data-en="NEXTRON offers precise, reliable and carefully considered solutions in the world of audio technology and electronics. Our goal is for technology not merely to work, but to create real value.">A NEXTRON az audiotechnika és az elektronika világában kínál precíz, megbízható és átgondolt megoldásokat. Célunk, hogy a technológia ne csupán működjön, hanem valódi értéket teremtsen.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#services" data-en="View services">Szolgáltatások megtekintése</a>
+            <a class="button button-outline" href="#contact" data-en="Get in touch">Kapcsolatfelvétel</a>
+          </div>
+          <p class="slogan" lang="en">Technology. Precision. Innovation.</p>
+        </div>
+
+        <!-- Zajos jel lép be az erősítőbe, tiszta jel jön ki belőle -->
+        <svg class="signal" viewBox="0 0 560 360" role="img" aria-label="Zajos jelből tiszta jel lesz egy erősítőn áthaladva" data-en-aria-label="A noisy signal becomes clean after passing through an amplifier">
+          <g class="signal-grid">
+            <path d="M0 60H560M0 120H560M0 180H560M0 240H560M0 300H560"/>
+            <path d="M40 0V360M100 0V360M160 0V360M220 0V360M280 0V360M340 0V360M400 0V360M460 0V360M520 0V360"/>
+          </g>
+          <path class="signal-noisy" d="M0 180L10 170L16 188L26 152L34 174L44 140L52 162L62 146L70 184L80 172L88 210L98 190L106 222L116 198L124 214L134 176L142 192L152 160L160 184L170 176L200 180"/>
+          <path class="signal-amp" d="M200 105V255L330 180Z"/>
+          <path class="signal-clean" d="M330 180C350 60 370 60 388 180S426 300 446 180S484 60 503 180S541 300 560 180"/>
+          <circle class="signal-node" cx="200" cy="180" r="6"/>
+          <circle class="signal-node" cx="330" cy="180" r="6"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===== SZOLGÁLTATÁSOK =====
+         Új szolgáltatás: másolj le egy teljes <article class="card"> blokkot. -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-en="Services">Szolgáltatások</h2>
+          <p data-en="Audio technology is at the heart of our work, complemented by electronics repair and custom design.">Munkánk középpontjában az audiotechnika áll, amelyet elektronikai szerviz és egyedi tervezés egészít ki.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card card-main">
+            <div>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true">
+                <rect x="10" y="4" width="28" height="40" rx="3"/><circle cx="24" cy="29" r="9"/><circle cx="24" cy="29" r="3"/><circle cx="24" cy="12" r="3"/>
+              </svg>
+              <h3 data-en="Audio technology">Audiotechnika</h3>
+              <p data-en="Our main field: inspecting, repairing and maintaining hi-fi and audio equipment.">Fő tevékenységünk: hifi- és hangtechnikai eszközök vizsgálata, javítása és karbantartása.</p>
+            </div>
+            <ul>
+              <li data-en="Inspection of hi-fi and audio equipment">Hifi- és hangtechnikai eszközök vizsgálata</li>
+              <li data-en="Amplifier diagnostics and repair">Erősítők diagnosztikája és javítása</li>
+              <li data-en="Audio fault finding">Audiotechnikai hibakeresés</li>
+              <li data-en="Maintenance of audio equipment">Hangtechnikai eszközök karbantartása</li>
+              <li data-en="Inspection of electronic audio systems">Elektronikus hangtechnikai rendszerek vizsgálata</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="13" y="13" width="22" height="22" rx="2"/><path d="M19 13V5M29 13V5M19 43V35M29 43V35M13 19H5M13 29H5M43 19H35M43 29H35"/>
+            </svg>
+            <h3 data-en="Electronics repair">Elektronikai szerviz</h3>
+            <ul>
+              <li data-en="Inspection of electronic devices">Elektronikai eszközök vizsgálata</li>
+              <li data-en="Circuit-level fault finding">Áramköri egységek hibakeresése</li>
+              <li data-en="Component replacement">Alkatrészek cseréje</li>
+              <li data-en="Soldering work">Forrasztási munkák</li>
+              <li data-en="Repair of electronic equipment">Elektronikai berendezések javítása</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M4 24H13L16 15L22 33L28 15L32 24H44"/><circle cx="4" cy="24" r="2"/><circle cx="44" cy="24" r="2"/><path d="M8 6H40M8 42H40"/>
+            </svg>
+            <h3 data-en="Custom electronics design">Egyedi elektronikai tervezés</h3>
+            <ul>
+              <li data-en="Custom circuit design">Egyedi áramkörök tervezése</li>
+              <li data-en="Building electronic prototypes">Elektronikai prototípusok készítése</li>
+              <li data-en="Bringing custom electronics ideas to life">Egyedi elektronikai ötletek megvalósítása</li>
+              <li data-en="Experimental and development projects">Kísérleti és fejlesztési projektek</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TÖRTÉNETÜNK ===== -->
+    <section class="section section-ice" id="story">
+      <div class="container story">
+        <h2 data-en="Our story">Történetünk</h2>
+        <div class="story-text">
+          <p class="story-intro" data-en="NEXTRON began as the idea of a young founder who has always been interested in the world of electronics, and audio technology in particular.">A NEXTRON egy olyan fiatal alapító elképzeléséből indult, akit mindig is érdekelt az elektronika és különösen az audiotechnika világa.</p>
+          <p data-en="Understanding how technology works, examining electronic devices, tracing faults and finding practical solutions gradually grew into a more serious goal.">A technológia működésének megértése, az elektronikai eszközök vizsgálata, a hibakeresés és a gyakorlati megoldások megtalálása fokozatosan egy komolyabb céllá formálódott.</p>
+          <p data-en="I want to put the knowledge I have gained, my continuous learning and my hands-on experience to use in a business of my own.">A megszerzett tudást, a folyamatos tanulást és a gyakorlati tapasztalatokat szeretném egy önálló vállalkozás keretében kamatoztatni.</p>
+          <p data-en="NEXTRON aims to represent precision, reliability and quality workmanship in every project.">A NEXTRON célja, hogy minden projektben a precizitást, a megbízhatóságot és a minőségi munkavégzést képviselje.</p>
+          <p data-en="I believe that behind every technological solution that works well, there is knowledge, care and dedication.">Hiszem, hogy minden jól működő technológiai megoldás mögött tudás, odafigyelés és elhivatottság áll.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ÉRTÉKEINK ===== -->
+    <section class="section section-navy" id="values">
+      <div class="container">
+        <h2 data-en="Our values">Értékeink</h2>
+        <div class="values">
+          <div class="value">
+            <h3 data-en="Precision">Precizitás</h3>
+            <p data-en="Every detail matters.">Minden részlet számít.</p>
+          </div>
+          <div class="value">
+            <h3 data-en="Reliability">Megbízhatóság</h3>
+            <p data-en="Considered and responsible work.">Átgondolt és felelősségteljes munkavégzés.</p>
+          </div>
+          <div class="value">
+            <h3 data-en="Innovation">Innováció</h3>
+            <p data-en="Continuous progress and the search for new solutions.">Folyamatos fejlődés és új megoldások keresése.</p>
+          </div>
+          <div class="value">
+            <h3 data-en="Expertise">Szakértelem</h3>
+            <p data-en="Learning, gaining experience and deliberate development.">Tanulás, tapasztalatszerzés és tudatos fejlesztés.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KAPCSOLAT ===== -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div>
+          <h2 data-en="Contact">Kapcsolatfelvétel</h2>
+          <p data-en="Describe the device, the fault or your idea in a few sentences.">Írd le néhány mondatban az eszközt, a hibát vagy az ötletedet.</p>
+
+          <!-- HELYŐRZŐK: cseréld a valódi adatokra -->
+          <dl class="contact-data">
+            <div>
+              <dt data-en="Email">E-mail-cím</dt>
+              <dd data-en="[Email address to be added]">[E-mail-cím helye]</dd>
+            </div>
+            <div>
+              <dt data-en="Phone">Telefonszám</dt>
+              <dd data-en="[Phone number to be added]">[+36 30 551 8491]</dd>
+            </div>
+            <div>
+              <dt data-en="Service area">Működési terület</dt>
+              <dd data-en="[Service area to be added]">[Működési terület helye]</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- KÜLDÉS BEKÖTÉSE: a FORM_ID helyére írd a Formspree azonosítót -->
+        <form class="form" id="contact-form" action="https://formspree.io/f/FORM_ID" method="POST">
+          <div class="field">
+            <label for="name" data-en="Name">Név</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email" data-en="Email">E-mail-cím</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="150" required aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="subject" data-en="Subject">Tárgy</label>
+            <input id="subject" name="subject" type="text" maxlength="150" required aria-describedby="subject-error">
+            <p class="error" id="subject-error"></p>
+          </div>
+          <div class="field">
+            <label for="message" data-en="Message">Üzenet</label>
+            <textarea id="message" name="message" rows="6" maxlength="3000" required aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+
+          <!-- Rejtett csapda a spamrobotoknak -->
+          <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <button class="button button-blue" id="submit-button" type="submit" data-en="Send message">Üzenet küldése</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== LÁBLÉC ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">NEXTRON</span>
+      <span lang="en">Technology. Precision. Innovation.</span>
+      <span>© <span id="year">2026</span> NEXTRON</span>
+    </div>
+  </footer>
+</body>
+</html>
