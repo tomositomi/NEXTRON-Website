@@ -267,6 +267,18 @@ img, svg { display: block; max-width: 100%; }
 .contact-data dt { font-weight: 600; }
 .contact-data dd { margin: 2px 0 0; overflow-wrap: anywhere; }
 
+.map-embed {
+  margin-top: 24px;
+}
+.map-embed iframe {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: 360px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
 .form {
   position: relative;
   padding: clamp(24px, 4vw, 40px);
@@ -341,6 +353,7 @@ img, svg { display: block; max-width: 100%; }
   .hero-actions { flex-direction: column; }
   .card-main { gap: 24px; }
   .story { gap: 24px; }
+  .map-embed iframe { height: 280px; }
   .form { margin-inline: -20px; border-radius: 0; padding: 32px 20px; }
   .form .button { width: 100%; }
 }
